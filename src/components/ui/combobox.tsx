@@ -3,14 +3,14 @@
 import * as React from "react";
 import { Combobox as ComboboxPrimitive } from "@base-ui/react";
 
-import { cn } from "@/modules/shared/lib/utils";
-import { Button } from "@/modules/shared/components/ui/button";
+import { cn } from "@/lib/utils";
+import { Button } from "@/components/ui/button";
 import {
   InputGroup,
   InputGroupAddon,
   InputGroupButton,
   InputGroupInput,
-} from "@/modules/shared/components/ui/input-group";
+} from "@/components/ui/input-group";
 import { HugeiconsIcon } from "@hugeicons/react";
 import {
   ArrowDown01Icon,
