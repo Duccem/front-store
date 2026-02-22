@@ -145,7 +145,11 @@ export function Testimonials() {
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         {/* Header */}
-        <div ref={headerRef} className="text-center mb-16">
+        <div
+          ref={headerRef}
+          className="text-center mb-16"
+          suppressHydrationWarning
+        >
           <span
             className={`text-sm tracking-[0.3em] uppercase text-primary mb-4 block ${headerVisible ? "animate-blur-in opacity-0" : "opacity-0"}`}
             style={

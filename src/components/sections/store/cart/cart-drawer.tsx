@@ -2,6 +2,7 @@
 
 import { Minus, Plus, Trash2, ShoppingBag } from "lucide-react";
 import Image from "next/image";
+import { useRouter } from "next/navigation";
 import {
   Drawer,
   DrawerClose,
@@ -14,6 +15,7 @@ import {
 import { useCart } from "./cart-context";
 
 export function CartDrawer() {
+  const router = useRouter();
   const {
     items,
     removeItem,
@@ -23,6 +25,11 @@ export function CartDrawer() {
     itemCount,
     subtotal,
   } = useCart();
+
+  const handleCheckout = () => {
+    setIsOpen(false);
+    router.push("/checkout");
+  };
 
   const shipping = 0;
   const total = subtotal + shipping;
@@ -147,6 +154,7 @@ export function CartDrawer() {
             {/* Checkout Button */}
             <button
               type="button"
+              onClick={handleCheckout}
               className="w-full bg-primary text-primary-foreground py-4 rounded-full font-medium hover:bg-primary/90 boty-transition"
             >
               Checkout
