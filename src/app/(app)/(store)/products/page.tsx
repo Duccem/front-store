@@ -6,6 +6,7 @@ import Link from "next/link";
 import { ShoppingBag, SlidersHorizontal, X } from "lucide-react";
 import { Header } from "@/components/sections/store/navigation";
 import { Footer } from "@/components/sections/store/footer";
+import { useCart } from "@/components/sections/store/cart/cart-context";
 
 const products = [
   // Serums
@@ -15,7 +16,7 @@ const products = [
     description: "Vitamin C brightening formula",
     price: 68,
     originalPrice: null,
-    image: "/images/products/serum-bottles-1.png",
+    image: "/images/products/serum.jpg",
     badge: "Bestseller",
     category: "serums",
   },
@@ -25,7 +26,7 @@ const products = [
     description: "Hyaluronic acid moisture boost",
     price: 62,
     originalPrice: null,
-    image: "/images/products/eye-serum-bottles.png",
+    image: "/images/products/serum.jpg",
     badge: null,
     category: "serums",
   },
@@ -35,7 +36,7 @@ const products = [
     description: "Retinol & peptide complex",
     price: 78,
     originalPrice: null,
-    image: "/images/products/amber-dropper-bottles.png",
+    image: "/images/products/serum.jpg",
     badge: "New",
     category: "serums",
   },
@@ -45,7 +46,7 @@ const products = [
     description: "Niacinamide brightening boost",
     price: 58,
     originalPrice: 68,
-    image: "/images/products/spray-bottles.png",
+    image: "/images/products/serum.jpg",
     badge: "Sale",
     category: "serums",
   },
@@ -56,7 +57,7 @@ const products = [
     description: "Deep moisture with hyaluronic acid",
     price: 54,
     originalPrice: null,
-    image: "/images/products/cream-jars-colored.png",
+    image: "/images/products/serum.jpg",
     badge: null,
     category: "moisturizers",
   },
@@ -66,7 +67,7 @@ const products = [
     description: "Soothing botanical wash",
     price: 38,
     originalPrice: 48,
-    image: "/images/products/tube-bottles.png",
+    image: "/images/products/serum.jpg",
     badge: "Sale",
     category: "cleansers",
   },
@@ -76,7 +77,7 @@ const products = [
     description: "Restorative overnight treatment",
     price: 64,
     originalPrice: null,
-    image: "/images/products/jars-wooden-lid.png",
+    image: "/images/products/serum.jpg",
     badge: "Bestseller",
     category: "moisturizers",
   },
@@ -86,7 +87,7 @@ const products = [
     description: "Protection & hydration",
     price: 58,
     originalPrice: null,
-    image: "/images/products/pump-bottles-lavender.png",
+    image: "/images/products/serum.jpg",
     badge: null,
     category: "moisturizers",
   },
@@ -97,7 +98,7 @@ const products = [
     description: "Nourishing facial oil blend",
     price: 72,
     originalPrice: null,
-    image: "/images/products/amber-dropper-bottles.png",
+    image: "/images/products/serum.jpg",
     badge: "New",
     category: "oils",
   },
@@ -107,7 +108,7 @@ const products = [
     description: "Pure organic rosehip extract",
     price: 48,
     originalPrice: null,
-    image: "/images/products/serum-bottles-1.png",
+    image: "/images/products/serum.jpg",
     badge: null,
     category: "oils",
   },
@@ -117,7 +118,7 @@ const products = [
     description: "Balancing & lightweight",
     price: 42,
     originalPrice: null,
-    image: "/images/products/spray-bottles.png",
+    image: "/images/products/serum.jpg",
     badge: null,
     category: "oils",
   },
@@ -127,7 +128,7 @@ const products = [
     description: "Moroccan beauty elixir",
     price: 56,
     originalPrice: null,
-    image: "/images/products/pump-bottles-cream.png",
+    image: "/images/products/serum.jpg",
     badge: "Bestseller",
     category: "oils",
   },
@@ -138,7 +139,7 @@ const products = [
     description: "Weekly brightening treatment",
     price: 45,
     originalPrice: null,
-    image: "/images/products/mask.jpg",
+    image: "/images/products/serum.jpg",
     badge: null,
     category: "masks",
   },
@@ -148,7 +149,7 @@ const products = [
     description: "pH restoring mist",
     price: 32,
     originalPrice: null,
-    image: "/images/products/toner.jpg",
+    image: "/images/products/serum.jpg",
     badge: "New",
     category: "toners",
   },
@@ -327,6 +328,7 @@ function ProductCard({
   index: number;
   isVisible: boolean;
 }) {
+  const { addItem } = useCart();
   const [imageLoaded, setImageLoaded] = useState(false);
 
   return (
@@ -373,9 +375,16 @@ function ProductCard({
           {/* Quick add button */}
           <button
             type="button"
-            className="absolute bottom-4 right-4 w-12 h-12 rounded-full bg-background/90 backdrop-blur-sm flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 boty-transition boty-shadow"
+            className="absolute bottom-4 right-4 w-12 h-12 rounded-full bg-background/90 backdrop-blur-sm flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 boty-transition boty-shadow cursor-pointer"
             onClick={(e) => {
               e.preventDefault();
+              addItem({
+                id: product.id,
+                name: product.name,
+                price: product.price,
+                image: product.image,
+                description: product.description,
+              });
             }}
             aria-label="Add to cart"
           >

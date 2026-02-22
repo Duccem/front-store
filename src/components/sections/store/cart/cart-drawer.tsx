@@ -29,7 +29,7 @@ export function CartDrawer() {
 
   return (
     <Drawer open={isOpen} onOpenChange={setIsOpen} direction="right">
-      <DrawerContent className="h-full w-full sm:max-w-[440px]">
+      <DrawerContent className="h-full w-full sm:max-w-[800px]">
         <DrawerHeader className="border-b border-border/50 p-6 py-2.5">
           <DrawerTitle className="font-serif text-2xl">Cart</DrawerTitle>
           <DrawerDescription>

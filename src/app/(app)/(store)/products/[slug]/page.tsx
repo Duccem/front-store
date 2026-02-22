@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import { Header } from "@/components/sections/store/navigation";
 import { Footer } from "@/components/sections/store/footer";
+import { useCart } from "@/components/sections/store/cart/cart-context";
 
 const products: Record<
   string,
@@ -63,7 +64,7 @@ const products: Record<
       "A rich yet lightweight moisturizer that delivers intense hydration without heaviness. Formulated with hyaluronic acid and botanical butters for all-day nourishment.",
     price: 54,
     originalPrice: null,
-    image: "/images/products/moisturizer.jpg",
+    image: "/images/products/serum.jpg",
     sizes: ["50ml", "100ml"],
     details:
       "Hydra Cream features multi-weight hyaluronic acid to hydrate at every level of the skin. Shea butter and jojoba oil lock in moisture while squalane provides a silky, non-greasy finish. Perfect for normal to dry skin seeking lasting comfort.",
@@ -82,7 +83,7 @@ const products: Record<
       "A soothing botanical wash that removes impurities while respecting your skin's natural balance. Perfect for sensitive skin and daily use.",
     price: 38,
     originalPrice: 48,
-    image: "/images/products/cleanser.jpg",
+    image: "/images/products/serum.jpg",
     sizes: ["150ml", "250ml"],
     details:
       "Our Gentle Cleanser uses coconut-derived surfactants that cleanse effectively without stripping. Enriched with chamomile, oat extract, and aloe vera, it calms and soothes as it cleanses. pH-balanced and dermatologist tested for sensitive skin.",
@@ -101,7 +102,7 @@ const products: Record<
       "A luxurious blend of precious botanical oils that deeply nourish and restore skin overnight. Wake up to softer, more supple skin.",
     price: 72,
     originalPrice: null,
-    image: "/images/products/oil.jpg",
+    image: "/images/products/serum.jpg",
     sizes: ["30ml", "50ml"],
     details:
       "Renewal Oil combines argan, rosehip, and marula oils with vitamin E for intensive overnight nourishment. This dry oil absorbs quickly, leaving skin soft without residue. Ideal for mature or dehydrated skin seeking restoration.",
@@ -134,6 +135,7 @@ export default function ProductPage() {
     "details",
   );
   const [isAdded, setIsAdded] = useState(false);
+  const { addItem } = useCart();
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -146,6 +148,13 @@ export default function ProductPage() {
   const handleAddToCart = () => {
     setIsAdded(true);
     setTimeout(() => setIsAdded(false), 2000);
+    addItem({
+      id: product.id,
+      name: product.name,
+      description: product.description,
+      price: product.price,
+      image: product.image,
+    });
   };
 
   const accordionItems: {
