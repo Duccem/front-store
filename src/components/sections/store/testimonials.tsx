@@ -139,17 +139,10 @@ export function Testimonials() {
   }, []);
 
   return (
-    <section
-      className="py-24 bg-background overflow-hidden pb-24 pt-12"
-      suppressHydrationWarning
-    >
+    <section className="py-24 bg-background overflow-hidden pb-24 pt-12">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         {/* Header */}
-        <div
-          ref={headerRef}
-          className="text-center mb-16"
-          suppressHydrationWarning
-        >
+        <div ref={headerRef} className="text-center mb-16">
           <span
             className={`text-sm tracking-[0.3em] uppercase text-primary mb-4 block ${headerVisible ? "animate-blur-in opacity-0" : "opacity-0"}`}
             style={
