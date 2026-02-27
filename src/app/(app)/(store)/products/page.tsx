@@ -9,170 +9,162 @@ import { Footer } from "@/components/sections/store/footer";
 import { useCart } from "@/components/sections/store/cart/cart-context";
 
 const products = [
-  // Serums
+  // Labios
   {
-    id: "radiance-serum",
-    name: "Radiance Serum",
-    description: "Vitamin C brightening formula",
+    id: "labial-liquido-matte-rose",
+    name: "Labial Líquido Matte Rose",
+    description: "Color intenso de larga duración",
     price: 68,
     originalPrice: null,
     image: "/images/products/serum.jpg",
-    badge: "Bestseller",
-    category: "serums",
+    badge: "Más vendido",
+    category: "labios",
   },
   {
-    id: "hydrating-serum",
-    name: "Hydrating Serum",
-    description: "Hyaluronic acid moisture boost",
+    id: "gloss-cristal",
+    name: "Gloss Cristal",
+    description: "Brillo espejo sin sensación pegajosa",
     price: 62,
     originalPrice: null,
     image: "/images/products/serum.jpg",
     badge: null,
-    category: "serums",
+    category: "labios",
   },
   {
-    id: "age-defense-serum",
-    name: "Age Defense Serum",
-    description: "Retinol & peptide complex",
+    id: "delineador-labial-nude",
+    name: "Delineador Labial Nude",
+    description: "Trazo preciso y suave",
     price: 78,
     originalPrice: null,
     image: "/images/products/serum.jpg",
-    badge: "New",
-    category: "serums",
+    badge: "Nuevo",
+    category: "labios",
   },
   {
-    id: "glow-serum",
-    name: "Glow Serum",
-    description: "Niacinamide brightening boost",
+    id: "tinta-labios-cereza",
+    name: "Tinta de Labios Cereza",
+    description: "Acabado natural de larga fijación",
     price: 58,
     originalPrice: 68,
     image: "/images/products/serum.jpg",
-    badge: "Sale",
-    category: "serums",
+    badge: "Oferta",
+    category: "labios",
   },
-  // Creams
+  // Rostro
   {
-    id: "hydra-cream",
-    name: "Hydra Cream",
-    description: "Deep moisture with hyaluronic acid",
+    id: "base-ligera-luminosa",
+    name: "Base Ligera Luminosa",
+    description: "Cobertura media con acabado natural",
     price: 54,
     originalPrice: null,
     image: "/images/products/serum.jpg",
     badge: null,
-    category: "moisturizers",
+    category: "rostro",
   },
   {
-    id: "gentle-cleanser",
-    name: "Gentle Cleanser",
-    description: "Soothing botanical wash",
+    id: "corrector-soft-focus",
+    name: "Corrector Soft Focus",
+    description: "Cubre ojeras y unifica el tono",
     price: 38,
     originalPrice: 48,
     image: "/images/products/serum.jpg",
-    badge: "Sale",
-    category: "cleansers",
+    badge: "Oferta",
+    category: "rostro",
   },
   {
-    id: "night-cream",
-    name: "Night Cream",
-    description: "Restorative overnight treatment",
+    id: "rubor-crema-peach",
+    name: "Rubor en Crema Peach",
+    description: "Color modulable y efecto saludable",
     price: 64,
     originalPrice: null,
     image: "/images/products/serum.jpg",
-    badge: "Bestseller",
-    category: "moisturizers",
+    badge: "Más vendido",
+    category: "rostro",
   },
   {
-    id: "day-cream-spf",
-    name: "Day Cream SPF 30",
-    description: "Protection & hydration",
+    id: "polvo-compacto-air",
+    name: "Polvo Compacto Air",
+    description: "Sella el maquillaje con acabado suave",
     price: 58,
     originalPrice: null,
     image: "/images/products/serum.jpg",
     badge: null,
-    category: "moisturizers",
+    category: "rostro",
   },
-  // Oils
+  // Ojos
   {
-    id: "renewal-oil",
-    name: "Renewal Oil",
-    description: "Nourishing facial oil blend",
+    id: "paleta-sombras-sunset",
+    name: "Paleta de Sombras Sunset",
+    description: "12 tonos cálidos altamente pigmentados",
     price: 72,
     originalPrice: null,
     image: "/images/products/serum.jpg",
-    badge: "New",
-    category: "oils",
+    badge: "Nuevo",
+    category: "ojos",
   },
   {
-    id: "rosehip-oil",
-    name: "Rosehip Oil",
-    description: "Pure organic rosehip extract",
+    id: "mascara-volume-lift",
+    name: "Máscara Volume Lift",
+    description: "Volumen y definición sin grumos",
     price: 48,
     originalPrice: null,
     image: "/images/products/serum.jpg",
     badge: null,
-    category: "oils",
+    category: "ojos",
   },
   {
-    id: "jojoba-oil",
-    name: "Jojoba Oil",
-    description: "Balancing & lightweight",
+    id: "delineador-liquido-black",
+    name: "Delineador Líquido Black",
+    description: "Punta fina de alta precisión",
     price: 42,
     originalPrice: null,
     image: "/images/products/serum.jpg",
     badge: null,
-    category: "oils",
+    category: "ojos",
   },
   {
-    id: "argan-oil",
-    name: "Argan Oil",
-    description: "Moroccan beauty elixir",
+    id: "gel-cejas-fix",
+    name: "Gel de Cejas Fix",
+    description: "Fijación flexible durante todo el día",
     price: 56,
     originalPrice: null,
     image: "/images/products/serum.jpg",
-    badge: "Bestseller",
-    category: "oils",
+    badge: "Más vendido",
+    category: "ojos",
   },
-  // Masks & Toners (original products)
+  // Accesorios
   {
-    id: "glow-mask",
-    name: "Glow Mask",
-    description: "Weekly brightening treatment",
+    id: "set-brochas-pro",
+    name: "Set de Brochas Pro",
+    description: "Kit completo para rostro y ojos",
     price: 45,
     originalPrice: null,
     image: "/images/products/serum.jpg",
     badge: null,
-    category: "masks",
+    category: "accesorios",
   },
   {
-    id: "balance-toner",
-    name: "Balance Toner",
-    description: "pH restoring mist",
+    id: "esponja-soft-blend",
+    name: "Esponja Soft Blend",
+    description: "Difuminado uniforme y natural",
     price: 32,
     originalPrice: null,
     image: "/images/products/serum.jpg",
-    badge: "New",
-    category: "toners",
+    badge: "Nuevo",
+    category: "accesorios",
   },
 ];
 
-const categories = [
-  "all",
-  "serums",
-  "moisturizers",
-  "cleansers",
-  "oils",
-  "masks",
-  "toners",
-];
+const categories = ["todo", "labios", "rostro", "ojos", "accesorios"];
 
 export default function ShopPage() {
-  const [selectedCategory, setSelectedCategory] = useState("all");
+  const [selectedCategory, setSelectedCategory] = useState("todo");
   const [showFilters, setShowFilters] = useState(false);
   const [isVisible, setIsVisible] = useState(false);
   const gridRef = useRef<HTMLDivElement>(null);
 
   const filteredProducts =
-    selectedCategory === "all"
+    selectedCategory === "todo"
       ? products
       : products.filter((p) => p.category === selectedCategory);
 
@@ -213,13 +205,13 @@ export default function ShopPage() {
           {/* Header */}
           <div className="text-center mb-12">
             <span className="text-sm tracking-[0.3em] uppercase text-primary mb-4 block">
-              Our Collection
+              Nuestra colección
             </span>
             <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl text-foreground mb-4 text-balance">
-              Shop All Products
+              Comprar maquillaje
             </h1>
             <p className="text-lg text-muted-foreground max-w-md mx-auto">
-              Discover our complete range of natural skincare essentials
+              Descubre nuestra selección completa para labios, rostro y ojos
             </p>
           </div>
 
@@ -231,7 +223,7 @@ export default function ShopPage() {
               className="lg:hidden inline-flex items-center gap-2 text-sm text-foreground"
             >
               <SlidersHorizontal className="w-4 h-4" />
-              Filters
+              Filtros
             </button>
 
             {/* Desktop Categories */}
@@ -254,7 +246,7 @@ export default function ShopPage() {
 
             <span className="text-sm text-muted-foreground">
               {filteredProducts.length}{" "}
-              {filteredProducts.length === 1 ? "product" : "products"}
+              {filteredProducts.length === 1 ? "producto" : "productos"}
             </span>
           </div>
 
@@ -264,7 +256,7 @@ export default function ShopPage() {
               <div className="p-6">
                 <div className="flex items-center justify-between mb-8">
                   <h2 className="font-serif text-2xl text-foreground">
-                    Filters
+                    Filtros
                   </h2>
                   <button
                     type="button"
@@ -362,9 +354,9 @@ function ProductCard({
           {product.badge && (
             <span
               className={`absolute top-4 left-4 px-3 py-1 rounded-full text-xs tracking-wide ${
-                product.badge === "Sale"
+                product.badge === "Oferta"
                   ? "bg-destructive/10 text-destructive"
-                  : product.badge === "New"
+                  : product.badge === "Nuevo"
                     ? "bg-primary/10 text-primary"
                     : "bg-accent text-accent-foreground"
               }`}
@@ -386,7 +378,7 @@ function ProductCard({
                 description: product.description,
               });
             }}
-            aria-label="Add to cart"
+            aria-label="Agregar al carrito"
           >
             <ShoppingBag className="w-5 h-5 text-foreground" />
           </button>

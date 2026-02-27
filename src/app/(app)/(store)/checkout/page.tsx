@@ -101,10 +101,10 @@ export default function CheckoutPage() {
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="mb-10">
             <h1 className="font-serif text-4xl md:text-5xl text-foreground mb-2">
-              Checkout
+              Finalizar compra
             </h1>
             <p className="text-muted-foreground">
-              Complete your purchase securely.
+              Completa tu compra de forma segura.
             </p>
           </div>
 
@@ -112,14 +112,14 @@ export default function CheckoutPage() {
             <section className="max-w-2xl mx-auto bg-card rounded-2xl border border-border/50 p-8 text-center">
               <CheckCircle2 className="w-14 h-14 text-primary mx-auto mb-4" />
               <h2 className="font-serif text-3xl text-foreground mb-3">
-                Order Confirmed
+                Pedido confirmado
               </h2>
               <p className="text-muted-foreground mb-2">
-                Thank you for your purchase. Your order has been received.
+                Gracias por tu compra. Hemos recibido tu pedido.
               </p>
               {orderId && (
                 <p className="text-sm text-foreground mb-8">
-                  Order ID: {orderId}
+                  Número de pedido: {orderId}
                 </p>
               )}
               <div className="flex flex-col sm:flex-row gap-3 justify-center">
@@ -127,13 +127,13 @@ export default function CheckoutPage() {
                   href="/products"
                   className="inline-flex justify-center px-6 py-3 bg-primary text-primary-foreground rounded-full text-sm font-medium hover:bg-primary/90 boty-transition"
                 >
-                  Continue Shopping
+                  Seguir comprando
                 </Link>
                 <Link
                   href="/profile/orders"
                   className="inline-flex justify-center px-6 py-3 border border-border rounded-full text-sm font-medium hover:bg-muted boty-transition"
                 >
-                  View My Orders
+                  Ver mis pedidos
                 </Link>
               </div>
             </section>
@@ -141,16 +141,16 @@ export default function CheckoutPage() {
             <section className="max-w-2xl mx-auto bg-card rounded-2xl border border-border/50 p-8 text-center">
               <ShoppingBag className="w-12 h-12 text-muted-foreground mx-auto mb-4" />
               <h2 className="font-serif text-3xl text-foreground mb-3">
-                Your cart is empty
+                Tu carrito está vacío
               </h2>
               <p className="text-muted-foreground mb-8">
-                Add products to your cart before starting checkout.
+                Agrega productos al carrito antes de continuar.
               </p>
               <Link
                 href="/products"
                 className="inline-flex justify-center px-6 py-3 bg-primary text-primary-foreground rounded-full text-sm font-medium hover:bg-primary/90 boty-transition"
               >
-                Browse Products
+                Ver productos
               </Link>
             </section>
           ) : (
@@ -161,23 +161,23 @@ export default function CheckoutPage() {
               >
                 <section>
                   <h2 className="font-serif text-2xl text-foreground mb-5">
-                    Contact Information
+                    Información de contacto
                   </h2>
                   <div className="grid sm:grid-cols-2 gap-4">
                     <div className="space-y-2">
-                      <Label htmlFor="fullName">Full name</Label>
+                      <Label htmlFor="fullName">Nombre completo</Label>
                       <Input
                         id="fullName"
                         value={form.fullName}
                         onChange={(event) =>
                           handleChange("fullName", event.target.value)
                         }
-                        placeholder="Jane Doe"
+                        placeholder="Nombre completo"
                         required
                       />
                     </div>
                     <div className="space-y-2">
-                      <Label htmlFor="email">Email</Label>
+                      <Label htmlFor="email">Correo</Label>
                       <Input
                         id="email"
                         type="email"
@@ -190,14 +190,14 @@ export default function CheckoutPage() {
                       />
                     </div>
                     <div className="space-y-2 sm:col-span-2">
-                      <Label htmlFor="phone">Phone</Label>
+                      <Label htmlFor="phone">Teléfono</Label>
                       <Input
                         id="phone"
                         value={form.phone}
                         onChange={(event) =>
                           handleChange("phone", event.target.value)
                         }
-                        placeholder="+1 555 000 000"
+                        placeholder="+52 55 0000 0000"
                         required
                       />
                     </div>
@@ -206,35 +206,35 @@ export default function CheckoutPage() {
 
                 <section>
                   <h2 className="font-serif text-2xl text-foreground mb-5">
-                    Shipping Address
+                    Dirección de envío
                   </h2>
                   <div className="grid sm:grid-cols-2 gap-4">
                     <div className="space-y-2 sm:col-span-2">
-                      <Label htmlFor="address">Address</Label>
+                      <Label htmlFor="address">Dirección</Label>
                       <Input
                         id="address"
                         value={form.address}
                         onChange={(event) =>
                           handleChange("address", event.target.value)
                         }
-                        placeholder="Street and number"
+                        placeholder="Calle y número"
                         required
                       />
                     </div>
                     <div className="space-y-2">
-                      <Label htmlFor="city">City</Label>
+                      <Label htmlFor="city">Ciudad</Label>
                       <Input
                         id="city"
                         value={form.city}
                         onChange={(event) =>
                           handleChange("city", event.target.value)
                         }
-                        placeholder="New York"
+                        placeholder="Ciudad"
                         required
                       />
                     </div>
                     <div className="space-y-2">
-                      <Label htmlFor="postalCode">Postal code</Label>
+                      <Label htmlFor="postalCode">Código postal</Label>
                       <Input
                         id="postalCode"
                         value={form.postalCode}
@@ -246,14 +246,14 @@ export default function CheckoutPage() {
                       />
                     </div>
                     <div className="space-y-2 sm:col-span-2">
-                      <Label htmlFor="notes">Delivery notes (optional)</Label>
+                      <Label htmlFor="notes">Notas de entrega (opcional)</Label>
                       <Textarea
                         id="notes"
                         value={form.notes}
                         onChange={(event) =>
                           handleChange("notes", event.target.value)
                         }
-                        placeholder="Reference, apartment, instructions..."
+                        placeholder="Referencias, departamento, indicaciones..."
                       />
                     </div>
                   </div>
@@ -261,23 +261,23 @@ export default function CheckoutPage() {
 
                 <section>
                   <h2 className="font-serif text-2xl text-foreground mb-5">
-                    Payment Details
+                    Datos de pago
                   </h2>
                   <div className="grid sm:grid-cols-2 gap-4">
                     <div className="space-y-2 sm:col-span-2">
-                      <Label htmlFor="cardName">Cardholder name</Label>
+                      <Label htmlFor="cardName">Nombre del titular</Label>
                       <Input
                         id="cardName"
                         value={form.cardName}
                         onChange={(event) =>
                           handleChange("cardName", event.target.value)
                         }
-                        placeholder="Name on card"
+                        placeholder="Nombre en la tarjeta"
                         required
                       />
                     </div>
                     <div className="space-y-2 sm:col-span-2">
-                      <Label htmlFor="cardNumber">Card number</Label>
+                      <Label htmlFor="cardNumber">Número de tarjeta</Label>
                       <Input
                         id="cardNumber"
                         inputMode="numeric"
@@ -290,7 +290,7 @@ export default function CheckoutPage() {
                       />
                     </div>
                     <div className="space-y-2">
-                      <Label htmlFor="cardExpiry">Expiry</Label>
+                      <Label htmlFor="cardExpiry">Vencimiento</Label>
                       <Input
                         id="cardExpiry"
                         value={form.cardExpiry}
@@ -321,13 +321,13 @@ export default function CheckoutPage() {
                   type="submit"
                   className="w-full bg-primary text-primary-foreground py-4 rounded-full text-sm font-medium hover:bg-primary/90 boty-transition disabled:opacity-60"
                 >
-                  {isSubmitting ? "Processing order..." : "Place Order"}
+                  {isSubmitting ? "Procesando pedido..." : "Realizar pedido"}
                 </button>
               </form>
 
               <aside className="bg-card rounded-2xl border border-border/50 p-6 md:p-8 h-fit lg:sticky lg:top-28">
                 <h2 className="font-serif text-2xl text-foreground mb-5">
-                  Order Summary
+                  Resumen del pedido
                 </h2>
 
                 <div className="space-y-4 pb-5 border-b border-border/50">
@@ -341,7 +341,7 @@ export default function CheckoutPage() {
                           {item.name}
                         </p>
                         <p className="text-muted-foreground">
-                          Qty: {item.quantity}
+                          Cant.: {item.quantity}
                         </p>
                       </div>
                       <p className="font-medium text-foreground">
@@ -354,19 +354,19 @@ export default function CheckoutPage() {
                 <div className="space-y-3 pt-5 text-sm">
                   <div className="flex items-center justify-between text-muted-foreground">
                     <span>
-                      Subtotal ({itemCount} {itemCount === 1 ? "item" : "items"}
-                      )
+                      Subtotal ({itemCount}{" "}
+                      {itemCount === 1 ? "producto" : "productos"})
                     </span>
                     <span>{formatCurrency(subtotal)}</span>
                   </div>
                   <div className="flex items-center justify-between text-muted-foreground">
-                    <span>Shipping</span>
+                    <span>Envío</span>
                     <span>
-                      {shipping === 0 ? "Free" : formatCurrency(shipping)}
+                      {shipping === 0 ? "Gratis" : formatCurrency(shipping)}
                     </span>
                   </div>
                   <div className="flex items-center justify-between text-muted-foreground">
-                    <span>Taxes</span>
+                    <span>Impuestos</span>
                     <span>{formatCurrency(taxes)}</span>
                   </div>
                   <div className="flex items-center justify-between text-base font-semibold text-foreground pt-3 border-t border-border/50">

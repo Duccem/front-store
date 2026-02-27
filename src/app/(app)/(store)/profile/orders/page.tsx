@@ -3,24 +3,24 @@ import Link from "next/link";
 const orders = [
   {
     id: "SLM-104298",
-    date: "Feb 15, 2026",
+    date: "15 feb 2026",
     total: "$126.00",
-    status: "Delivered",
+    status: "Entregado",
   },
   {
     id: "SLM-103771",
-    date: "Jan 29, 2026",
+    date: "29 ene 2026",
     total: "$72.00",
-    status: "In Transit",
+    status: "En tránsito",
   },
 ];
 
 export default function OrdersPage() {
   return (
     <div className="bg-card border border-border/50 rounded-2xl p-6 md:p-8">
-      <h2 className="font-serif text-3xl text-foreground mb-3">Orders</h2>
+      <h2 className="font-serif text-3xl text-foreground mb-3">Pedidos</h2>
       <p className="text-muted-foreground mb-6">
-        Review your recent purchases.
+        Revisa tus compras recientes.
       </p>
 
       <div className="space-y-3">

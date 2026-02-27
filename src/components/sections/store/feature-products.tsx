@@ -6,142 +6,142 @@ import Link from "next/link";
 import { ShoppingBag } from "lucide-react";
 import { useCart } from "./cart/cart-context";
 
-type Category = "cream" | "oil" | "serum";
+type Category = "labios" | "rostro" | "ojos";
 
 const products = [
-  // Serums
+  // Labios
   {
-    id: "radiance-serum",
-    name: "Radiance Serum",
-    description: "Vitamin C brightening formula",
+    id: "labial-liquido-matte-rose",
+    name: "Labial Líquido Matte Rose",
+    description: "Color intenso de larga duración",
     price: 68,
     originalPrice: null,
     image: "/images/products/serum.jpg",
-    badge: "Bestseller",
-    category: "serum" as Category,
+    badge: "Más vendido",
+    category: "labios" as Category,
   },
   {
-    id: "hydrating-serum",
-    name: "Hydrating Serum",
-    description: "Hyaluronic acid moisture boost",
+    id: "gloss-cristal",
+    name: "Gloss Cristal",
+    description: "Brillo espejo sin sensación pegajosa",
     price: 62,
     originalPrice: null,
     image: "/images/products/serum.jpg",
     badge: null,
-    category: "serum" as Category,
+    category: "labios" as Category,
   },
   {
-    id: "age-defense-serum",
-    name: "Age Defense Serum",
-    description: "Retinol & peptide complex",
+    id: "delineador-labial-nude",
+    name: "Delineador Labial Nude",
+    description: "Trazo preciso y suave",
     price: 78,
     originalPrice: null,
     image: "/images/products/serum.jpg",
-    badge: "New",
-    category: "serum" as Category,
+    badge: "Nuevo",
+    category: "labios" as Category,
   },
   {
-    id: "glow-serum",
-    name: "Glow Serum",
-    description: "Niacinamide brightening boost",
+    id: "tinta-labios-cereza",
+    name: "Tinta de Labios Cereza",
+    description: "Acabado natural de larga fijación",
     price: 58,
     originalPrice: 68,
     image: "/images/products/serum.jpg",
-    badge: "Sale",
-    category: "serum" as Category,
+    badge: "Oferta",
+    category: "labios" as Category,
   },
-  // Creams
+  // Rostro
   {
-    id: "hydra-cream",
-    name: "Hydra Cream",
-    description: "Deep moisture with hyaluronic acid",
+    id: "base-ligera-luminosa",
+    name: "Base Ligera Luminosa",
+    description: "Cobertura media con acabado natural",
     price: 54,
     originalPrice: null,
     image: "/images/products/serum.jpg",
     badge: null,
-    category: "cream" as Category,
+    category: "rostro" as Category,
   },
   {
-    id: "gentle-cleanser",
-    name: "Gentle Cleanser",
-    description: "Soothing botanical wash",
+    id: "corrector-soft-focus",
+    name: "Corrector Soft Focus",
+    description: "Cubre ojeras y unifica el tono",
     price: 38,
     originalPrice: 48,
     image: "/images/products/serum.jpg",
-    badge: "Sale",
-    category: "cream" as Category,
+    badge: "Oferta",
+    category: "rostro" as Category,
   },
   {
-    id: "night-cream",
-    name: "Night Cream",
-    description: "Restorative overnight treatment",
+    id: "rubor-crema-peach",
+    name: "Rubor en Crema Peach",
+    description: "Color modulable y efecto saludable",
     price: 64,
     originalPrice: null,
     image: "/images/products/serum.jpg",
-    badge: "Bestseller",
-    category: "cream" as Category,
+    badge: "Más vendido",
+    category: "rostro" as Category,
   },
   {
-    id: "day-cream-spf",
-    name: "Day Cream SPF 30",
-    description: "Protection & hydration",
+    id: "polvo-compacto-air",
+    name: "Polvo Compacto Air",
+    description: "Sella el maquillaje con acabado suave",
     price: 58,
     originalPrice: null,
     image: "/images/products/serum.jpg",
     badge: null,
-    category: "cream" as Category,
+    category: "rostro" as Category,
   },
-  // Oils
+  // Ojos
   {
-    id: "renewal-oil",
-    name: "Renewal Oil",
-    description: "Nourishing facial oil blend",
+    id: "paleta-sombras-sunset",
+    name: "Paleta de Sombras Sunset",
+    description: "12 tonos cálidos altamente pigmentados",
     price: 72,
     originalPrice: null,
     image: "/images/products/serum.jpg",
-    badge: "New",
-    category: "oil" as Category,
+    badge: "Nuevo",
+    category: "ojos" as Category,
   },
   {
-    id: "rosehip-oil",
-    name: "Rosehip Oil",
-    description: "Pure organic rosehip extract",
+    id: "mascara-volume-lift",
+    name: "Máscara Volume Lift",
+    description: "Volumen y definición sin grumos",
     price: 48,
     originalPrice: null,
     image: "/images/products/serum.jpg",
     badge: null,
-    category: "oil" as Category,
+    category: "ojos" as Category,
   },
   {
-    id: "jojoba-oil",
-    name: "Jojoba Oil",
-    description: "Balancing & lightweight",
+    id: "delineador-liquido-black",
+    name: "Delineador Líquido Black",
+    description: "Punta fina de alta precisión",
     price: 42,
     originalPrice: null,
     image: "/images/products/serum.jpg",
     badge: null,
-    category: "oil" as Category,
+    category: "ojos" as Category,
   },
   {
-    id: "argan-oil",
-    name: "Argan Oil",
-    description: "Moroccan beauty elixir",
+    id: "gel-cejas-fix",
+    name: "Gel de Cejas Fix",
+    description: "Fijación flexible durante todo el día",
     price: 56,
     originalPrice: null,
     image: "/images/products/serum.jpg",
-    badge: "Bestseller",
-    category: "oil" as Category,
+    badge: "Más vendido",
+    category: "ojos" as Category,
   },
 ];
 
 const categories = [
-  { value: "cream" as Category, label: "Cream" },
-  { value: "oil" as Category, label: "Oil" },
-  { value: "serum" as Category, label: "Serum" },
+  { value: "rostro" as Category, label: "Rostro" },
+  { value: "ojos" as Category, label: "Ojos" },
+  { value: "labios" as Category, label: "Labios" },
 ];
 
 export function FeatureProducts() {
-  const [selectedCategory, setSelectedCategory] = useState<Category>("cream");
+  const [selectedCategory, setSelectedCategory] = useState<Category>("rostro");
   const [isVisible, setIsVisible] = useState(false);
   const [isTransitioning, setIsTransitioning] = useState(false);
   const [headerVisible, setHeaderVisible] = useState(false);
@@ -223,7 +223,7 @@ export function FeatureProducts() {
                 : {}
             }
           >
-            Our Collection
+            Nuestra colección
           </span>
           <h2
             className={`font-serif leading-tight text-foreground mb-4 text-balance text-7xl ${headerVisible ? "animate-blur-in opacity-0" : "opacity-0"}`}
@@ -233,7 +233,7 @@ export function FeatureProducts() {
                 : {}
             }
           >
-            Gentle essentials
+            Esenciales de maquillaje
           </h2>
           <p
             className={`text-lg text-muted-foreground max-w-md mx-auto ${headerVisible ? "animate-blur-in opacity-0" : "opacity-0"}`}
@@ -243,7 +243,7 @@ export function FeatureProducts() {
                 : {}
             }
           >
-            Thoughtfully crafted products for your daily skincare ritual
+            Productos creados para tu rutina diaria de maquillaje
           </p>
         </div>
 
@@ -255,9 +255,9 @@ export function FeatureProducts() {
               className="absolute top-1 bottom-1 bg-foreground rounded-full transition-all duration-300 ease-out shadow-sm"
               style={{
                 left:
-                  selectedCategory === "cream"
+                  selectedCategory === "rostro"
                     ? "4px"
-                    : selectedCategory === "oil"
+                    : selectedCategory === "ojos"
                       ? "calc(33.333% + 2px)"
                       : "calc(66.666%)",
                 width: "calc(33.333% - 4px)",
@@ -308,9 +308,9 @@ export function FeatureProducts() {
                   {product.badge && (
                     <span
                       className={`absolute top-4 left-4 px-3 py-1 rounded-full text-xs tracking-wide bg-white text-black ${
-                        product.badge === "Sale"
+                        product.badge === "Oferta"
                           ? "bg-destructive/10 text-destructive"
-                          : product.badge === "New"
+                          : product.badge === "Nuevo"
                             ? "bg-primary/10 text-primary"
                             : "bg-accent text-accent-foreground"
                       }`}
@@ -333,7 +333,7 @@ export function FeatureProducts() {
                         image: product.image,
                       });
                     }}
-                    aria-label="Add to cart"
+                    aria-label="Agregar al carrito"
                   >
                     <ShoppingBag className="w-4 h-4 text-foreground" />
                   </button>
@@ -369,7 +369,7 @@ export function FeatureProducts() {
             href="/products"
             className="inline-flex items-center justify-center gap-2 bg-transparent border border-foreground/20 text-foreground px-8 py-4 rounded-full text-sm tracking-wide boty-transition hover:bg-foreground/5"
           >
-            View All Products
+            Ver todos los productos
           </Link>
         </div>
       </div>

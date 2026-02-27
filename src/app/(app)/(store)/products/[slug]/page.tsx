@@ -37,89 +37,89 @@ const products: Record<
     delivery: string;
   }
 > = {
-  "radiance-serum": {
-    id: "radiance-serum",
-    name: "Radiance Serum",
-    tagline: "Illuminate your natural glow",
+  "labial-liquido-matte-rose": {
+    id: "labial-liquido-matte-rose",
+    name: "Labial Líquido Matte Rose",
+    tagline: "Color intenso que dura todo el día",
     description:
-      "A lightweight, fast-absorbing serum infused with Vitamin C and botanical extracts. Designed to brighten, even skin tone, and reveal your skin's natural radiance.",
+      "Labial líquido de alta pigmentación con acabado matte confortable. Define tus labios con un tono elegante y uniforme desde la primera aplicación.",
     price: 68,
     originalPrice: null,
     image: "/images/products/serum.jpg",
-    sizes: ["30ml", "50ml"],
+    sizes: ["4ml", "8ml"],
     details:
-      "Our Radiance Serum combines 15% stabilized Vitamin C with rosehip seed oil and sea buckthorn extract. The formula is designed to penetrate deep into the skin, targeting dark spots and uneven tone while protecting against environmental stressors. Suitable for all skin types, this serum is your daily dose of luminosity.",
+      "Su fórmula de secado rápido brinda cobertura uniforme y cómoda. Incluye aplicador de precisión para perfilar fácilmente y mantener un acabado impecable por horas.",
     howToUse:
-      "Apply 3-4 drops to cleansed face and neck morning and evening. Gently pat into skin until absorbed. Follow with your favorite Boty moisturizer. For best results, use consistently for 4-6 weeks.",
+      "Aplica sobre labios limpios empezando por el centro hacia las comisuras. Deja secar unos segundos para un acabado matte perfecto.",
     ingredients:
-      "Aqua, Ascorbic Acid (Vitamin C), Rosa Canina Seed Oil, Hippophae Rhamnoides Oil, Glycerin, Niacinamide, Tocopherol (Vitamin E), Ferulic Acid, Aloe Barbadensis Leaf Juice, Citrus Aurantium Dulcis Peel Oil, Lavandula Angustifolia Oil.",
+      "Isododecane, Dimethicone, Trimethylsiloxysilicate, Polybutene, Silica, Iron Oxides, Red 7 Lake, Tocopherol.",
     delivery:
-      "Free standard shipping on orders over $50. Express shipping available at checkout. All orders ship within 1-2 business days. Returns accepted within 30 days of purchase if product is unused and sealed.",
+      "Envío estándar gratis en compras mayores a $50. Envío exprés disponible al finalizar compra. Despachos en 1-2 días hábiles. Devoluciones dentro de 30 días si el producto está sellado.",
   },
-  "hydra-cream": {
-    id: "hydra-cream",
-    name: "Hydra Cream",
-    tagline: "Deep moisture, lasting comfort",
+  "base-ligera-luminosa": {
+    id: "base-ligera-luminosa",
+    name: "Base Ligera Luminosa",
+    tagline: "Cobertura media con acabado natural",
     description:
-      "A rich yet lightweight moisturizer that delivers intense hydration without heaviness. Formulated with hyaluronic acid and botanical butters for all-day nourishment.",
+      "Base fluida que unifica el tono y deja un efecto segunda piel. Ideal para looks frescos de día y construible para mayor cobertura.",
     price: 54,
     originalPrice: null,
     image: "/images/products/serum.jpg",
-    sizes: ["50ml", "100ml"],
+    sizes: ["30ml", "45ml"],
     details:
-      "Hydra Cream features multi-weight hyaluronic acid to hydrate at every level of the skin. Shea butter and jojoba oil lock in moisture while squalane provides a silky, non-greasy finish. Perfect for normal to dry skin seeking lasting comfort.",
+      "Su textura ligera se difumina fácilmente con brocha, esponja o dedos. Ofrece acabado luminoso controlado, sin sensación pesada.",
     howToUse:
-      "After cleansing and serum, apply a small amount to face and neck. Massage gently in upward motions. Use morning and evening as the final step of your skincare routine.",
+      "Aplica una pequeña cantidad en el centro del rostro y difumina hacia afuera. Ajusta la cobertura por capas según el acabado deseado.",
     ingredients:
-      "Aqua, Butyrospermum Parkii Butter, Simmondsia Chinensis Seed Oil, Sodium Hyaluronate, Squalane, Glycerin, Cetearyl Alcohol, Calendula Officinalis Extract, Chamomilla Recutita Extract, Tocopherol.",
+      "Aqua, Dimethicone, Cyclopentasiloxane, Glycerin, Titanium Dioxide, Iron Oxides, Niacinamide, Tocopherol.",
     delivery:
-      "Free standard shipping on orders over $50. Express shipping available at checkout. All orders ship within 1-2 business days. Returns accepted within 30 days of purchase if product is unused and sealed.",
+      "Envío estándar gratis en compras mayores a $50. Envío exprés disponible al finalizar compra. Despachos en 1-2 días hábiles. Devoluciones dentro de 30 días si el producto está sellado.",
   },
-  "gentle-cleanser": {
-    id: "gentle-cleanser",
-    name: "Gentle Cleanser",
-    tagline: "Cleanse without compromise",
+  "paleta-sombras-sunset": {
+    id: "paleta-sombras-sunset",
+    name: "Paleta de Sombras Sunset",
+    tagline: "Tonos cálidos para looks versátiles",
     description:
-      "A soothing botanical wash that removes impurities while respecting your skin's natural balance. Perfect for sensitive skin and daily use.",
+      "Paleta de 12 tonos matte y satinados con alta pigmentación. Perfecta para transiciones suaves y acabados intensos.",
     price: 38,
     originalPrice: 48,
     image: "/images/products/serum.jpg",
-    sizes: ["150ml", "250ml"],
+    sizes: ["12 tonos", "18 tonos"],
     details:
-      "Our Gentle Cleanser uses coconut-derived surfactants that cleanse effectively without stripping. Enriched with chamomile, oat extract, and aloe vera, it calms and soothes as it cleanses. pH-balanced and dermatologist tested for sensitive skin.",
+      "Sombras fáciles de difuminar, ideales para crear desde maquillaje natural hasta looks de noche. Incluye tonos base, transición y profundidad.",
     howToUse:
-      "Wet face with lukewarm water. Apply a small amount to fingertips and massage onto face in circular motions. Rinse thoroughly. Use morning and evening.",
+      "Aplica un tono de transición en la cuenca y construye intensidad en el párpado. Finaliza con un tono iluminador en el lagrimal.",
     ingredients:
-      "Aqua, Coco-Glucoside, Glycerin, Avena Sativa Kernel Extract, Aloe Barbadensis Leaf Juice, Chamomilla Recutita Extract, Panthenol, Allantoin, Citric Acid, Benzyl Alcohol, Potassium Sorbate.",
+      "Talc, Mica, Dimethicone, Magnesium Stearate, Titanium Dioxide, Iron Oxides, Ultramarines, Silica.",
     delivery:
-      "Free standard shipping on orders over $50. Express shipping available at checkout. All orders ship within 1-2 business days. Returns accepted within 30 days of purchase if product is unused and sealed.",
+      "Envío estándar gratis en compras mayores a $50. Envío exprés disponible al finalizar compra. Despachos en 1-2 días hábiles. Devoluciones dentro de 30 días si el producto está sellado.",
   },
-  "renewal-oil": {
-    id: "renewal-oil",
-    name: "Renewal Oil",
-    tagline: "Nourish deeply, glow eternally",
+  "mascara-volume-lift": {
+    id: "mascara-volume-lift",
+    name: "Máscara Volume Lift",
+    tagline: "Volumen definido sin grumos",
     description:
-      "A luxurious blend of precious botanical oils that deeply nourish and restore skin overnight. Wake up to softer, more supple skin.",
+      "Máscara de pestañas de larga duración que aporta volumen y elevación desde la raíz. Fórmula flexible para capas sin apelmazar.",
     price: 72,
     originalPrice: null,
     image: "/images/products/serum.jpg",
-    sizes: ["30ml", "50ml"],
+    sizes: ["8ml", "12ml"],
     details:
-      "Renewal Oil combines argan, rosehip, and marula oils with vitamin E for intensive overnight nourishment. This dry oil absorbs quickly, leaving skin soft without residue. Ideal for mature or dehydrated skin seeking restoration.",
+      "Cepillo de fibra diseñado para separar y dar volumen a cada pestaña. Resiste humedad y mantiene el rizo por horas.",
     howToUse:
-      "Apply 4-6 drops to palms and warm between hands. Press gently onto face and neck as the final step of your evening routine. Can also be mixed with moisturizer for added hydration.",
+      "Desliza el cepillo desde la raíz hacia las puntas con movimientos en zigzag. Repite para mayor intensidad.",
     ingredients:
-      "Argania Spinosa Kernel Oil, Rosa Canina Seed Oil, Sclerocarya Birrea Seed Oil, Tocopherol, Rosa Damascena Flower Oil, Lavandula Angustifolia Oil, Helianthus Annuus Seed Oil, Limonene, Linalool.",
+      "Aqua, Acrylates Copolymer, Beeswax, Carnauba Wax, Iron Oxides, Panthenol, Phenoxyethanol.",
     delivery:
-      "Free standard shipping on orders over $50. Express shipping available at checkout. All orders ship within 1-2 business days. Returns accepted within 30 days of purchase if product is unused and sealed.",
+      "Envío estándar gratis en compras mayores a $50. Envío exprés disponible al finalizar compra. Despachos en 1-2 días hábiles. Devoluciones dentro de 30 días si el producto está sellado.",
   },
 };
 
 const benefits = [
-  { icon: Leaf, label: "100% Natural" },
-  { icon: Heart, label: "Cruelty-Free" },
-  { icon: Recycle, label: "Eco-Friendly" },
-  { icon: Award, label: "Expert Approved" },
+  { icon: Leaf, label: "Fórmula cuidada" },
+  { icon: Heart, label: "Cruelty free" },
+  { icon: Recycle, label: "Empaque responsable" },
+  { icon: Award, label: "Aprobado por expertos" },
 ];
 
 type AccordionSection = "details" | "howToUse" | "ingredients" | "delivery";
@@ -127,7 +127,7 @@ type AccordionSection = "details" | "howToUse" | "ingredients" | "delivery";
 export default function ProductPage() {
   const params = useParams();
   const productId = params.slug as string;
-  const product = products[productId] || products["radiance-serum"];
+  const product = products[productId] || products["labial-liquido-matte-rose"];
 
   const [selectedSize, setSelectedSize] = useState(product.sizes[0]);
   const [quantity, setQuantity] = useState(1);
@@ -162,10 +162,14 @@ export default function ProductPage() {
     title: string;
     content: string;
   }[] = [
-    { key: "details", title: "Details", content: product.details },
-    { key: "howToUse", title: "How to Use", content: product.howToUse },
-    { key: "ingredients", title: "Ingredients", content: product.ingredients },
-    { key: "delivery", title: "Delivery & Returns", content: product.delivery },
+    { key: "details", title: "Detalles", content: product.details },
+    { key: "howToUse", title: "Modo de uso", content: product.howToUse },
+    { key: "ingredients", title: "Ingredientes", content: product.ingredients },
+    {
+      key: "delivery",
+      title: "Envíos y devoluciones",
+      content: product.delivery,
+    },
   ];
 
   return (
@@ -180,7 +184,7 @@ export default function ProductPage() {
             className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground boty-transition mb-8"
           >
             <ChevronLeft className="w-4 h-4" />
-            Back to Shop
+            Volver a la tienda
           </Link>
 
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-20">
@@ -200,7 +204,7 @@ export default function ProductPage() {
               {/* Header */}
               <div className="mb-8">
                 <span className="text-sm tracking-[0.3em] uppercase text-primary mb-2 block">
-                  Boty Essentials
+                  Esenciales Salome
                 </span>
                 <h1 className="font-serif text-4xl md:text-5xl text-foreground mb-3">
                   {product.name}
@@ -220,7 +224,7 @@ export default function ProductPage() {
                     ))}
                   </div>
                   <span className="text-sm text-muted-foreground">
-                    (128 reviews)
+                    (128 reseñas)
                   </span>
                 </div>
 
@@ -244,7 +248,7 @@ export default function ProductPage() {
               {/* Size Selector */}
               <div className="mb-6">
                 <label className="text-sm font-medium text-foreground mb-3 block">
-                  Size
+                  Tamaño
                 </label>
                 <div className="flex gap-3">
                   {product.sizes.map((size) => (
@@ -267,14 +271,14 @@ export default function ProductPage() {
               {/* Quantity Selector */}
               <div className="mb-8">
                 <label className="text-sm font-medium text-foreground mb-3 block">
-                  Quantity
+                  Cantidad
                 </label>
                 <div className="inline-flex items-center gap-4 bg-card rounded-full px-2 py-2 boty-shadow">
                   <button
                     type="button"
                     onClick={() => setQuantity(Math.max(1, quantity - 1))}
                     className="w-10 h-10 rounded-full bg-background flex items-center justify-center text-foreground/60 hover:text-foreground boty-transition"
-                    aria-label="Decrease quantity"
+                    aria-label="Disminuir cantidad"
                   >
                     <Minus className="w-4 h-4" />
                   </button>
@@ -285,7 +289,7 @@ export default function ProductPage() {
                     type="button"
                     onClick={() => setQuantity(quantity + 1)}
                     className="w-10 h-10 rounded-full bg-background flex items-center justify-center text-foreground/60 hover:text-foreground boty-transition"
-                    aria-label="Increase quantity"
+                    aria-label="Aumentar cantidad"
                   >
                     <Plus className="w-4 h-4" />
                   </button>
@@ -306,17 +310,17 @@ export default function ProductPage() {
                   {isAdded ? (
                     <>
                       <Check className="w-4 h-4" />
-                      Added to Cart
+                      Agregado al carrito
                     </>
                   ) : (
-                    "Add to Cart"
+                    "Agregar al carrito"
                   )}
                 </button>
                 <button
                   type="button"
                   className="flex-1 inline-flex items-center justify-center gap-2 bg-transparent border border-foreground/20 text-foreground px-8 py-4 rounded-full text-sm tracking-wide boty-transition hover:bg-foreground/5"
                 >
-                  Buy Now
+                  Comprar ahora
                 </button>
               </div>
 

@@ -7,23 +7,23 @@ import { Recycle, Leaf, Flower2, Globe } from "lucide-react";
 const features = [
   {
     icon: Recycle,
-    title: "Eco-Friendly Packaging",
-    description: "Recyclable and biodegradable materials",
+    title: "Empaques responsables",
+    description: "Materiales reciclables y reducción de plástico",
   },
   {
     icon: Leaf,
-    title: "100% Natural",
-    description: "No synthetic chemicals or parabens",
+    title: "Fórmulas cuidadas",
+    description: "Sin ingredientes agresivos para tu piel",
   },
   {
     icon: Flower2,
-    title: "Plant-Based",
-    description: "Botanical extracts and essential oils",
+    title: "Texturas cómodas",
+    description: "Maquillaje ligero para uso diario",
   },
   {
     icon: Globe,
-    title: "Ethical Sourcing",
-    description: "Fair trade certified ingredients",
+    title: "Producción consciente",
+    description: "Selección responsable de materias primas",
   },
 ];
 
@@ -121,11 +121,11 @@ export function FeaturesSection() {
                 <div className="flex-shrink-0"></div>
                 <div>
                   <h3 className="text-xl text-foreground mb-2 font-medium">
-                    100% <span className="">Plant-Based</span>
+                    Maquillaje de <span className="">alto desempeño</span>
                   </h3>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    Formulated exclusively with botanical ingredients and
-                    natural plant extracts.
+                    Diseñado para acompañarte del día a la noche con acabados
+                    duraderos y cómodos.
                   </p>
                 </div>
               </div>
@@ -142,31 +142,31 @@ export function FeaturesSection() {
             {/* Background Image */}
             <Image
               src="/images/products/0ed61900-dd29-4dd2-bc2d-abc2db54c352.png"
-              alt="Natural ingredients"
+              alt="Productos de maquillaje"
               fill
               className="object-cover"
             />
 
             <div className="relative z-10">
               <h3 className="text-3xl md:text-4xl text-white mb-2">
-                100% Natural
+                100% actitud
               </h3>
               <h3 className="text-2xl md:text-3xl text-white/70 mb-4">
-                100% You
+                100% tu estilo
               </h3>
 
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-white/90 text-sm">
                   <Leaf className="w-4 h-4 flex-shrink-0" />
-                  <span>No Harsh Chemicals</span>
+                  <span>Fórmulas suaves</span>
                 </div>
                 <div className="flex items-center gap-2 text-white/90 text-sm">
                   <Flower2 className="w-4 h-4 flex-shrink-0" />
-                  <span>Plant-Based Goodness</span>
+                  <span>Pigmento de alto impacto</span>
                 </div>
                 <div className="flex items-center gap-2 text-white/90 text-sm">
                   <Globe className="w-4 h-4 flex-shrink-0" />
-                  <span>Ethically Sourced</span>
+                  <span>Producción responsable</span>
                 </div>
               </div>
             </div>
@@ -199,11 +199,9 @@ export function FeaturesSection() {
               <div className="inline-flex items-center justify-center w-10 h-10 mb-3">
                 <Recycle className="w-8 h-8 text-black" />
               </div>
-              <h3 className="font-sans text-base mb-1 text-black">
-                Eco-Friendly
-              </h3>
+              <h3 className="font-sans text-base mb-1 text-black">Empaque</h3>
               <h3 className="text-2xl md:text-3xl mb-2 text-black">
-                Packaging
+                consciente
               </h3>
             </div>
           </div>
@@ -251,7 +249,7 @@ export function FeaturesSection() {
                   : {}
               }
             >
-              Why Boty
+              Por qué Salome
             </span>
             <h2
               className={`font-serif text-4xl leading-tight text-foreground mb-6 text-balance md:text-7xl ${headerVisible ? "animate-blur-in opacity-0" : "opacity-0"}`}
@@ -261,7 +259,7 @@ export function FeaturesSection() {
                   : {}
               }
             >
-              Care that breathes.
+              Maquillaje que se adapta a ti.
             </h2>
             <p
               className={`text-lg text-muted-foreground leading-relaxed mb-10 max-w-md ${headerVisible ? "animate-blur-in opacity-0" : "opacity-0"}`}
@@ -271,9 +269,9 @@ export function FeaturesSection() {
                   : {}
               }
             >
-              We believe skincare should be a gentle ritual, not a complicated
-              routine. Every product is crafted with intention and love for your
-              skin.
+              Creemos en una belleza práctica y auténtica: productos de
+              maquillaje que potencian tu estilo, fáciles de aplicar y hechos
+              para durar.
             </p>
 
             {/* Feature Cards */}

@@ -8,72 +8,72 @@ const testimonials = [
     name: "Sarah M.",
     location: "New York",
     rating: 5,
-    text: "My skin has never felt so soft and nourished. The Radiance Serum is now a permanent part of my morning routine.",
-    product: "Radiance Serum",
+    text: "El Labial Líquido Matte Rose dura horas y el color se ve increíble desde la primera pasada.",
+    product: "Labial Líquido Matte Rose",
   },
   {
     id: 2,
     name: "Emma L.",
     location: "Los Angeles",
     rating: 5,
-    text: "Finally, skincare that actually feels natural. No more harsh chemicals. My sensitive skin loves Boty products.",
-    product: "Gentle Cleanser",
+    text: "La base es súper ligera, no se siente pesada y deja un acabado natural precioso.",
+    product: "Base Ligera Luminosa",
   },
   {
     id: 3,
     name: "Jessica R.",
     location: "Chicago",
     rating: 5,
-    text: "The Hydra Cream is absolutely divine. It absorbs beautifully and keeps my skin hydrated all day long.",
-    product: "Hydra Cream",
+    text: "La máscara Volume Lift me abre la mirada sin grumos. Se volvió mi favorita.",
+    product: "Máscara Volume Lift",
   },
   {
     id: 4,
     name: "Maria K.",
     location: "Miami",
     rating: 5,
-    text: "I've tried countless serums but nothing compares to the glow I get from Boty. Absolutely transformative.",
-    product: "Glow Serum",
+    text: "La paleta Sunset tiene tonos pigmentados y fáciles de difuminar, perfecta para diario o noche.",
+    product: "Paleta de Sombras Sunset",
   },
   {
     id: 5,
     name: "Sophie T.",
     location: "Seattle",
     rating: 5,
-    text: "The packaging is beautiful and sustainable. I feel good knowing I'm choosing eco-friendly skincare.",
-    product: "Night Cream",
+    text: "El empaque es precioso y práctico. Se nota el cuidado en cada detalle de la marca.",
+    product: "Rubor en Crema Peach",
   },
   {
     id: 6,
     name: "Anna P.",
     location: "Boston",
     rating: 5,
-    text: "My acne-prone skin has cleared up since switching to Boty. Natural ingredients really make a difference.",
-    product: "Gentle Cleanser",
+    text: "El corrector cubre súper bien las ojeras y no se cuartea durante el día.",
+    product: "Corrector Soft Focus",
   },
   {
     id: 7,
     name: "Claire B.",
     location: "Austin",
     rating: 5,
-    text: "The texture of the Renewal Oil is perfection. It absorbs quickly and leaves my skin glowing.",
-    product: "Renewal Oil",
+    text: "El delineador es preciso y no se corre; ideal para un cat eye rápido.",
+    product: "Delineador Líquido Black",
   },
   {
     id: 8,
     name: "Lily W.",
     location: "Portland",
     rating: 5,
-    text: "I love that Boty is cruelty-free and vegan. Great products that align with my values.",
-    product: "Hydra Cream",
+    text: "Me encanta que sea cruelty free. Son productos buenísimos y alineados con mis valores.",
+    product: "Gloss Cristal",
   },
   {
     id: 9,
     name: "Rachel D.",
     location: "Denver",
     rating: 5,
-    text: "The scent is so subtle and natural. No overpowering fragrances, just pure botanical goodness.",
-    product: "Radiance Serum",
+    text: "El polvo compacto controla el brillo sin apagar la piel. Acabado impecable.",
+    product: "Polvo Compacto Air",
   },
 ];
 
@@ -151,7 +151,7 @@ export function Testimonials() {
                 : {}
             }
           >
-            Kind Words
+            Opiniones reales
           </span>
           <h2
             className={`font-serif text-4xl leading-tight text-foreground text-balance md:text-7xl ${headerVisible ? "animate-blur-in opacity-0" : "opacity-0"}`}
@@ -161,7 +161,7 @@ export function Testimonials() {
                 : {}
             }
           >
-            Loved by thousands
+            Favoritos de miles
           </h2>
         </div>
 

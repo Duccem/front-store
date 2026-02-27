@@ -5,23 +5,23 @@ import { Instagram, Facebook, Twitter } from "lucide-react";
 
 const footerLinks = {
   shop: [
-    { name: "All Products", href: "/products" },
-    { name: "Serums", href: "/products?category=serums" },
-    { name: "Moisturizers", href: "/products?category=moisturizers" },
-    { name: "Cleansers", href: "/products?category=cleansers" },
-    { name: "Gift Sets", href: "/products" },
+    { name: "Todos los productos", href: "/products" },
+    { name: "Labios", href: "/products?category=labios" },
+    { name: "Rostro", href: "/products?category=rostro" },
+    { name: "Ojos", href: "/products?category=ojos" },
+    { name: "Sets", href: "/products" },
   ],
   about: [
-    { name: "Our Story", href: "/" },
-    { name: "Ingredients", href: "/" },
-    { name: "Sustainability", href: "/" },
-    { name: "Press", href: "/" },
+    { name: "Nuestra historia", href: "/" },
+    { name: "Calidad", href: "/" },
+    { name: "Sostenibilidad", href: "/" },
+    { name: "Prensa", href: "/" },
   ],
   support: [
-    { name: "Contact Us", href: "/" },
+    { name: "Contáctanos", href: "/" },
     { name: "FAQ", href: "/" },
-    { name: "Shipping", href: "/" },
-    { name: "Returns", href: "/" },
+    { name: "Envíos", href: "/" },
+    { name: "Devoluciones", href: "/" },
   ],
 };
 
@@ -41,8 +41,8 @@ export function Footer() {
           <div className="col-span-2 md:col-span-1">
             <h2 className="font-serif text-3xl text-foreground mb-4">Salome</h2>
             <p className="text-sm text-muted-foreground leading-relaxed mb-6">
-              Natural skincare for those who believe beauty should feel as good
-              as it looks.
+              Maquillaje para quienes quieren verse bien y sentirse auténticas
+              todos los días.
             </p>
             <div className="flex gap-4">
               <a
@@ -77,7 +77,7 @@ export function Footer() {
 
           {/* Shop Links */}
           <div>
-            <h3 className="font-medium text-foreground mb-4">Shop</h3>
+            <h3 className="font-medium text-foreground mb-4">Tienda</h3>
             <ul className="space-y-3">
               {footerLinks.shop.map((link) => (
                 <li key={link.name}>
@@ -94,7 +94,7 @@ export function Footer() {
 
           {/* About Links */}
           <div>
-            <h3 className="font-medium text-foreground mb-4">About</h3>
+            <h3 className="font-medium text-foreground mb-4">Nosotros</h3>
             <ul className="space-y-3">
               {footerLinks.about.map((link) => (
                 <li key={link.name}>
@@ -111,7 +111,7 @@ export function Footer() {
 
           {/* Support Links */}
           <div>
-            <h3 className="font-medium text-foreground mb-4">Support</h3>
+            <h3 className="font-medium text-foreground mb-4">Soporte</h3>
             <ul className="space-y-3">
               {footerLinks.support.map((link) => (
                 <li key={link.name}>
@@ -131,20 +131,21 @@ export function Footer() {
         <div className="pt-10 border-t border-border/50">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-sm text-muted-foreground">
-              © {new Date().getFullYear()} Salome. All rights reserved.
+              © {new Date().getFullYear()} Salome. Todos los derechos
+              reservados.
             </p>
             <div className="flex gap-6">
               <Link
                 href="/"
                 className="text-sm text-muted-foreground hover:text-foreground boty-transition"
               >
-                Privacy Policy
+                Política de privacidad
               </Link>
               <Link
                 href="/"
                 className="text-sm text-muted-foreground hover:text-foreground boty-transition"
               >
-                Terms of Service
+                Términos de servicio
               </Link>
             </div>
           </div>

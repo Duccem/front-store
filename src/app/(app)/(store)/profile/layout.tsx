@@ -9,22 +9,22 @@ import { Footer } from "@/components/sections/store/footer";
 const profileLinks = [
   {
     href: "/profile",
-    label: "Overview",
+    label: "Resumen",
     icon: UserCircle,
   },
   {
     href: "/profile/favorites",
-    label: "Favorites",
+    label: "Favoritos",
     icon: Heart,
   },
   {
     href: "/profile/orders",
-    label: "Orders",
+    label: "Pedidos",
     icon: Package,
   },
   {
     href: "/profile/payment-methods",
-    label: "Payment Methods",
+    label: "Métodos de pago",
     icon: CreditCard,
   },
 ];
@@ -42,10 +42,10 @@ export default function ProfileLayout({
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="mb-10">
             <h1 className="font-serif text-4xl md:text-5xl text-foreground mb-2">
-              My Profile
+              Mi perfil
             </h1>
             <p className="text-muted-foreground">
-              Manage your account, orders and preferences.
+              Gestiona tu cuenta, pedidos y preferencias.
             </p>
           </div>
 

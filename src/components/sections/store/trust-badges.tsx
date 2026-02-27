@@ -6,23 +6,23 @@ import { Leaf, Droplets, Sparkles, Flower2 } from "lucide-react";
 const badges = [
   {
     icon: Leaf,
-    title: "Organic Certified",
-    description: "100% organic ingredients",
+    title: "Calidad certificada",
+    description: "Ingredientes seleccionados",
   },
   {
     icon: Droplets,
-    title: "Natural Extracts",
-    description: "Pure botanical formulas",
+    title: "Fórmulas ligeras",
+    description: "Texturas cómodas para todo el día",
   },
   {
     icon: Sparkles,
-    title: "Clean Beauty",
-    description: "No toxic chemicals",
+    title: "Color real",
+    description: "Pigmentos que resaltan tu estilo",
   },
   {
     icon: Flower2,
-    title: "Vegan Formula",
-    description: "Plant-powered skincare",
+    title: "Cruelty free",
+    description: "Maquillaje consciente y responsable",
   },
 ];
 

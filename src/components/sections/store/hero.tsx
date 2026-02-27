@@ -48,7 +48,7 @@ export function Hero() {
               className="text-sm uppercase mb-6 block text-black animate-blur-in opacity-0 tracking-normal"
               style={{ animationDelay: "0.2s", animationFillMode: "forwards" }}
             >
-              Natural Skincare
+              Maquillaje para todos los días
             </span>
             <h2 className="font-serif text-5xl md:text-6xl lg:text-7xl leading-[1.1] mb-6 text-balance text-black">
               <span
@@ -58,7 +58,7 @@ export function Hero() {
                   animationFillMode: "forwards",
                 }}
               >
-                Glow gently.
+                Exprésate
               </span>
               <span
                 className="block animate-blur-in opacity-0 font-semibold xl:text-9xl text-7xl"
@@ -67,15 +67,15 @@ export function Hero() {
                   animationFillMode: "forwards",
                 }}
               >
-                Naturally you.
+                con color.
               </span>
             </h2>
             <p
               className="text-lg leading-relaxed mb-10 max-w-md mx-auto lg:mx-0 text-black animate-blur-in opacity-0"
               style={{ animationDelay: "0.8s", animationFillMode: "forwards" }}
             >
-              Discover skincare that breathes with you. Pure ingredients, gentle
-              rituals, radiant results.
+              Descubre maquillaje versátil para ojos, labios y rostro. Texturas
+              cómodas, tonos favorecedores y acabado profesional.
             </p>
             <div
               className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-blur-in opacity-0"
@@ -85,7 +85,7 @@ export function Hero() {
                 href="/products"
                 className="group inline-flex items-center justify-center gap-3 bg-primary text-primary-foreground px-8 py-4 rounded-full text-sm tracking-wide boty-transition hover:bg-primary/90 boty-shadow"
               >
-                Shop Now
+                Comprar ahora
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 boty-transition" />
               </Link>
             </div>
@@ -96,7 +96,7 @@ export function Hero() {
       {/* Scroll indicator */}
       <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-black">
         <span className="text-xs tracking-widest uppercase font-bold">
-          Scroll
+          Desliza
         </span>
         <div className="w-px h-12 bg-foreground/20 relative overflow-hidden">
           <div className="absolute top-0 left-0 w-full h-1/2 bg-foreground/60 animate-pulse" />
