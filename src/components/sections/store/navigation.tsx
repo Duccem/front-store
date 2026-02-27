@@ -37,19 +37,19 @@ export function Header() {
               href="/products"
               className="text-sm tracking-wide text-foreground/70 hover:text-foreground boty-transition"
             >
-              Tienda
+              Productos
+            </Link>
+            <Link
+              href="/blog"
+              className="text-sm tracking-wide text-foreground/70 hover:text-foreground boty-transition"
+            >
+              Ideas y consejos
             </Link>
             <Link
               href="/"
               className="text-sm tracking-wide text-foreground/70 hover:text-foreground boty-transition"
             >
-              Nosotros
-            </Link>
-            <Link
-              href="/"
-              className="text-sm tracking-wide text-foreground/70 hover:text-foreground boty-transition"
-            >
-              Colecciones
+              Contactanos
             </Link>
           </div>
 
@@ -58,12 +58,7 @@ export function Header() {
             href="/"
             className="absolute left-1/2 -translate-x-1/2 flex flex-col items-center gap-0"
           >
-            <h1 className="font-serif text-3xl tracking-wider text-foreground">
-              Salome
-            </h1>
-            <span className="text-xs uppercase text-foreground font-sans">
-              make up
-            </span>
+            <img src="/images/LogoSalomeNegro.avif" alt="" className="h-12" />
           </Link>
 
           {/* Right Actions */}
